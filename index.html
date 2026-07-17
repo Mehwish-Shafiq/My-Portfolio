@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehwish Shafiq</title>
+    <link rel="stylesheet" href="style.css">
+   <script src="particles.js?v=2" defer></script>
+</head>
+<body>
+
+<nav>
+    <button id="theme-btn">🌙</button>
+<script>
+  const btn = document.getElementById('theme-btn');
+  
+  btn.addEventListener('click', () => {
+    document.body.classList.toggle('light-theme');
+    btn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙';
+  });
+</script>
+    <a href="#Home" title="Home"><i class="fa-solid fa-house"></i></a>
+    <a href="#About" title="About"><i class="fa-solid fa-user"></i></a>
+    <a href="#Skills" title="Skills"><i class="fa-solid fa-code"></i></a>
+    <a href="#Experience" title="Experience"><i class="fa-solid fa-briefcase"></i></a>
+    <a href="#Projects" title="Projects"><i class="fa-solid fa-diagram-project"></i></a>
+    <a href="#Contact" title="Contact"><i class="fa-solid fa-envelope"></i></a>
+    
+</nav>
+ 
+  <section id="Home">
+    <div class="hero-card">
+      <h1>Hi, I'm Mehwish Shafiq</h1>
+      <h1>Data Engineer | AI/ML Engineer | Data Scientist | Data Analyst</h1>
+      <p>Turning Data into Intelligent Solutions through AI, Machine Learning, and Data Engineering</p>
+    </div>
+  </section>
+
+  <section id="About">
+    <div class="about-card">
+      <h1><i class="fa-solid fa-user"></i> About</h1>
+      <p>
+      I am Mehwish Shafiq, a passionate Data Science graduate with a strong interest in Data Engineering, AI/ML Engineering, and Data Science. I enjoy transforming raw data into meaningful insights by building machine learning models, developing scalable data pipelines, and creating interactive dashboards that solve real-world problems.
+      My technical skills include Python, SQL, Machine Learning, Data Analysis, Streamlit, Power BI, Pandas, NumPy, Scikit-learn, Databricks, and Git/GitHub. I am continuously expanding my knowledge of cloud technologies, big data tools, and modern AI frameworks to build efficient and intelligent data-driven applications.
+      I believe in continuous learning, problem-solving, and creating impactful solutions through technology. My goal is to start my career as a Data Engineer or AI/ML Engineer, where I can apply my technical skills, contribute to innovative projects, and continue growing as a technology professional.
+      </p>
+      <div class="hero-buttons">
+        <a href="resume.pdf" download class="btn"><i class="fa-solid fa-download"></i> Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="Skills">
+    <div class="skills-card">
+      <h1>Skills</h1>
+
+      <h2><i class="fa-solid fa-laptop-code"></i> Programming Languages</h2>
+      <div class="skill-list">
+        <span>SQL</span>
+        <span>Python</span>
+      </div>
+
+      <h2><i class="fa-solid fa-chart-line"></i> Data Analysis</h2>
+      <div class="skill-list">
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>Microsoft Excel</span>
+        <span>Data Cleaning</span>
+        <span>Data Preprocessing</span>
+        <span>Exploratory Data Analysis (EDA)</span>
+      </div>
+
+      <h2><i class="fa-solid fa-robot"></i> AI & Machine Learning</h2>
+      <div class="skill-list">
+        <span>Scikit-learn</span>
+        <span>Machine Learning</span>
+        <span>Regression</span>
+        <span>Classification</span>
+        <span>Feature Engineering</span>
+        <span>Model Evaluation</span>
+        <span>Predictive Modeling</span>
+      </div>
+
+      <h2><i class="fa-solid fa-database"></i> Data Engineering</h2>
+      <div class="skill-list">
+        <span>ETL Pipelines</span>
+        <span>PySpark</span>
+        <span>Databricks</span>
+        <span>Azure Data Factory (ADF)</span>
+        <span>Snowflake</span>
+        <span>Data Warehousing</span>
+      </div>
+
+      <h2><i class="fa-solid fa-plug"></i> APIs & Integration</h2>
+      <div class="skill-list">
+        <span>REST APIs</span>
+        <span>OpenWeather API</span>
+        <span>API Integration</span>
+        <span>JSON Data Handling</span>
+      </div>
+
+      <h2><i class="fa-solid fa-chart-pie"></i> Data Visualization</h2>
+      <div class="skill-list">
+        <span>Power BI</span>
+        <span>Tableau</span>
+        <span>Streamlit</span>
+        <span>Plotly</span>
+        <span>Matplotlib</span>
+      </div>
+
+      <h2><i class="fa-solid fa-server"></i> Databases</h2>
+      <div class="skill-list">
+        <span>MySQL</span>
+        <span>SQLite</span>
+      </div>
+
+      <h2><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Technologies</h2>
+      <div class="skill-list">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>Jupyter Notebook</span>
+        <span>VS Code</span>
+      </div>
+
+      <h2><i class="fa-solid fa-book-open"></i> Currently Learning</h2>
+      <div class="skill-list">
+        <span>AI Agents</span>
+        <span>Large Language Models (LLMs)</span>
+        <span>LangChain</span>
+        <span>MLOps</span>
+        <span>Cloud Data Engineering</span>
+        <span>Docker</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="Experience">
+    <div class="experience-card">
+      <h1><i class="fa-solid fa-briefcase"></i> Experience</h1>
+      <h2>Academic & Personal Projects</h2>
+      <p>Throughout my academic journey, I have gained practical experience by working on multiple real-world and university projects in Data Science, AI/ML, and Data Engineering.</p>
+      <h2>Key Responsibilities</h2>
+      <ul>
+        <li>Built machine learning models for prediction and data analysis.</li>
+        <li>Designed ETL pipelines for data extraction, transformation, and loading.</li>
+        <li>Developed interactive dashboards using Streamlit and Power BI.</li>
+        <li>Integrated REST APIs to fetch and process live data.</li>
+        <li>Performed data cleaning, preprocessing, and exploratory data analysis (EDA).</li>
+        <li>Worked with Databricks, Azure Data Factory, Snowflake, and PySpark for data engineering workflows.</li>
+        <li>Managed source code and project versioning using Git and GitHub.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="Projects">
+    <h1><i class="fa-solid fa-diagram-project"></i> Projects</h1>
+
+    <div class="project-card">
+      <h2><i class="fa-solid fa-leaf"></i> Pakistan Air Quality Dashboard</h2>
+      <h2>Description</h2>
+      <p>Built an interactive dashboard to monitor Pakistan's air quality using live weather and air quality data. The application provides visual insights, historical trends, and machine learning-based predictions to help users better understand environmental conditions.</p>
+      <h2>Technologies</h2>
+      <ul>
+        <li>Python</li>
+        <li>Streamlit</li>
+        <li>Pandas</li>
+        <li>Plotly</li>
+        <li>Machine Learning</li>
+        <li>OpenWeather API</li>
+        <li>Scikit-learn</li>
+      </ul>
+      <h2>Key Features</h2>
+      <ul>
+        <li>Live Air Quality Data</li>
+        <li>Interactive Dashboard</li>
+        <li>Data Visualization</li>
+        <li>AQI Prediction</li>
+        <li>Historical Analysis</li>
+        <li>API Integration</li>
+        <li>Performance Optimization</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h2><i class="fa-solid fa-gears"></i> Data Engineering Pipeline</h2>
+      <h2>Description</h2>
+      <p>Designed an ETL pipeline using Databricks, Azure Data Factory, PySpark, and Snowflake to extract, transform, and load data into a structured data warehouse.</p>
+      <h2>Technologies</h2>
+      <ul>
+        <li>PySpark</li>
+        <li>Databricks</li>
+        <li>Azure Data Factory</li>
+        <li>Snowflake</li>
+        <li>SQL</li>
+      </ul>
+      <h2>Key Features</h2>
+      <ul>
+        <li>ETL Pipeline</li>
+        <li>Data Transformation</li>
+        <li>Data Warehouse</li>
+        <li>Data Validation</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h2><i class="fa-solid fa-cloud"></i> Azure Data Factory ETL Pipeline</h2>
+      <h2>Description</h2>
+      <p>Developed an end-to-end ETL pipeline using Azure Data Factory to automate data extraction, transformation, and loading across multiple data sources.</p>
+      <h2>Technologies</h2>
+      <ul>
+        <li>Azure Data Factory</li>
+        <li>SQL</li>
+        <li>Databricks</li>
+        <li>Azure</li>
+      </ul>
+      <h2>Key Features</h2>
+      <ul>
+        <li>ETL Automation</li>
+        <li>Pipeline Scheduling</li>
+        <li>Data Integration</li>
+        <li>Data Transformation</li>
+        <li>Error Handling</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h2><i class="fa-solid fa-warehouse"></i> Enterprise Data Warehouse using Snowflake</h2>
+      <h2>Description</h2>
+      <p>Designed and implemented an enterprise data warehouse by integrating multiple datasets into Snowflake for efficient analytics and reporting.</p>
+      <h2>Technologies</h2>
+      <ul>
+        <li>Snowflake</li>
+        <li>SQL</li>
+        <li>Databricks</li>
+      </ul>
+      <h2>Key Features</h2>
+      <ul>
+        <li>Data Warehousing</li>
+        <li>Fact & Dimension Tables</li>
+        <li>Data Modeling</li>
+        <li>Star Schema</li>
+        <li>SQL Analytics</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <h2><i class="fa-solid fa-chart-column"></i> Power BI Business Intelligence Dashboard</h2>
+      <h2>Description</h2>
+      <p>Created an interactive business intelligence dashboard to visualize KPIs, trends, and business performance using Power BI.</p>
+      <h2>Technologies</h2>
+      <ul>
+        <li>Power BI</li>
+        <li>SQL</li>
+      </ul>
+      <h2>Key Features</h2>
+      <ul>
+        <li>Interactive Reports</li>
+        <li>KPI Monitoring</li>
+        <li>Data Visualization</li>
+        <li>Business Insights</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="Contact">
+    <div class="contact-card">
+      <h1>Let's Connect!</h1>
+      <p>I am always open to discussing Data Engineering, AI/ML, Data Science opportunities, collaborations, and innovative projects. Feel free to reach out through email or connect with me on LinkedIn.</p>
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:mehwishs029@gmail.com" target="main">mehwishs029@gmail.com</a>
+        <br><br>
+        <i class="fa-brands fa-github"></i>
+        <a href="https://github.com/Mehwish-Shafiq" target="main">GitHub Repository</a>
+        <br><br>
+        <i class="fa-brands fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/mehwish-shafiq-155495388/" target="main">Mehwish Shafiq</a>
+        <br><br>
+        <i class="fa-solid fa-location-dot"></i>
+        <a href="https://www.google.com/maps/search/Lahore,+Pakistan" target="_blank">Lahore, Pakistan</a>
+       </p>
+    </div>
+  </section>
+
+  <section id="message-card">
+    <div class="message-card">
+       <h4>Send a Message</h4>
+       <form action="https://formspree.io/f/mbdndrnl" method="POST">
+         <label>Your Name</label>
+         <input type="text" name="name" required>
+
+         <label>Your Email</label>
+         <input type="email" name="email" required>
+
+         <label>Your Message</label>
+         <textarea name="message" required></textarea>
+
+         <button type="submit" class="btn">Send Message</button>
+       </form>
+     </div>
+  </section>
+
+  <footer>
+    <p>Thanks for visiting my portfolio ❤️</p>
+    <p>
+      <i class="fa-regular fa-copyright"></i>
+      2026 Mehwish Shafiq. All Rights Reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
+
